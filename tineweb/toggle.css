@@ -1,0 +1,76 @@
+        .toggle_div{
+            position: relative;
+            /* left: 45px; */
+            /* border: 1px solid; */
+            box-sizing: border-box;
+            overflow: hidden;
+            width: 70px;
+        }
+        .toggle_div .toggle_button{
+            background-color: transparent;
+            border-radius: 10px;
+            border: none;
+            /* border: 1px solid; */
+            box-sizing: border-box;
+            color: white;
+            width: 100%;
+            height: 40px;
+            padding: 10px;
+            position: relative;
+                z-index: 4;
+        }
+        .toggle_div .toggle_button:hover{
+            /* background-color: blue; */
+            cursor: pointer;
+        }
+        .toggle_div .linebox{
+            background-color: transparent;
+            border: 2px solid ;
+            display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 7px;
+            color: transparent;
+            width: 100%;
+            height: 100%;
+            padding: 7px;
+            position: absolute;
+                top: 0;
+        }
+        .linebox .line{
+            background-color: white;
+            /* border-radius: 50%; */
+            width: 55%;
+            height: 2px;
+            position: relative;
+            transition: all 0.3s ease-in-out;
+        }
+        .line1{
+            transform: rotate(-45deg);
+            top: 4.6px;
+            /* width: 30%; */
+        }
+        .line2{
+            transform: rotate(45deg);
+            bottom: 4.6px;
+            /* width: 30%; */
+        }
+        .line3{
+            left: -50px;
+        }
+        .clear{
+            display: none;
+        }
+        .line_rev3{
+            display: block;
+            left: 0px;
+        }
+        .line_rev1{
+            transform: rotate(0);
+            top: 0;
+        }
+        .line_rev2{
+            transform: rotate(0);
+            bottom: 0;
+        }
